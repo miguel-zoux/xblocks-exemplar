@@ -78,6 +78,21 @@ hooks.Filters.ENV_PATCHES.add_item(
 )
 ```
 
+### Cover logo
+
+The Cover XBlock's course introduction can show a logo above the title.
+Set `COVERBLOCK_LOGO_URL` to the logo's URL in both the LMS and CMS Django settings.
+The logo sits on a dark photo or color, so use a light version.
+With Tutor, patch `openedx-common-settings`:
+
+```python
+from tutor import hooks
+
+hooks.Filters.ENV_PATCHES.add_item(
+    ("openedx-common-settings", 'COVERBLOCK_LOGO_URL = "https://example.com/logo.svg"')
+)
+```
+
 ## Development Workflow
 
 ### Backend
