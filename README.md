@@ -6,7 +6,7 @@ A collection of related XBlocks.
 
 - **Card Carousel XBlock**: an XBlock that can present a list of cards in a Carousel. The cards support multiple layouts for presenting the content.
 - **Card Grid XBlock**: an XBlock that renders a grid of cards.
-- **Cover XBlock**: an aesthetically pleasing block intended for use as a section introduction.
+- **Cover XBlock**: opens a page and shows learners where they are in the course; the author picks the page type (course, section or lesson introduction, summaries, tests, unit, career readiness or separator), which sets the layout.
 - **External Resources XBlock**: an XBlock that lists curated external resources (type, publisher and expected time) that learners can mark as read.
 - **Ideas Overview XBlock**: an XBlock that renders a grid of dot-point ideas.
 - **Keypoint XBlock:** a sleek looking glossary xblock, which helps to list down keypoint and defination.
