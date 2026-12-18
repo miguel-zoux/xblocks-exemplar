@@ -73,7 +73,7 @@ key sections here:
 - hooks: These define functions that can be used in the token processing
   pipeline. The "docs" hook for instance is used to generate documentation for
   the tokens. You could also declare this using `StyleDictionary.registerFormat`
-  which is what you might seen in upstream Paragon code.
+  which is what you might have seen in upstream Paragon code.
 - include: This list all the default design tokens that can be referenced by the
   XBlock's tokens. Here we include all the token files from Paragon.
 - parsers: Normally tokens are defined in JSON files with deep nesting. This
