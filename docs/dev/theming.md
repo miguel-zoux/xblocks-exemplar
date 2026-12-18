@@ -25,7 +25,7 @@ designs.
 Every time you introduce a new CSS variable, you should use it without a
 fallback in the blocks stylesheet, but introduce a tokenised version of that
 variable in the component's `./tokens/default.toml` file. Or if it's a complex
-component with a lot of variables, you can instead make `./tokens/default/` a
+component with a lot of variables, you can instead make `./tokens/default/`
 folder and create multiple `.toml` files inside for each sub-component.
 
 When tokens are build into CSS variables, they effectively replace the dots (.)
